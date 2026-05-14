@@ -1,0 +1,123 @@
+﻿  OOP.cpp
+D:\OLDlaptep\Old repos\OOP\OOP\OOP.cpp(2,30): warning C4081: expected 'newline'; found ';'
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(32,25): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(37,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(49,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(80,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(107,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(133,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(147,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(166,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(186,29): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(191,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(213,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(234,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(255,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(292,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(317,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(346,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(365,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsString.h(490,29): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsUtil.h(19,14): warning C4091: 'static ': ignored on left of 'clsUtil::enCharType' when no variable is declared
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsUtil.h(132,21): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsUtil.h(140,21): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsUser.h(176,9): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegister' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'OOP.cpp')
+      D:\OLDlaptep\Old repos\OOP\OOP\clsUser.h(19,9):
+      see declaration of 'clsUser::stLoginRegister'
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsInputValidate.h(130,26): warning C4244: '=': conversion from 'double' to 'short', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(198,9): warning C4240: nonstandard extension used: access to 'clsBankClient::stTrnsferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'OOP.cpp')
+      D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(179,9):
+      see declaration of 'clsBankClient::stTrnsferLogRecord'
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(189,33): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(190,42): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(191,43): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(420,23): warning C4244: '+=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(433,24): warning C4244: '-=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(450,18): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsAddClientScreen.h(47,68): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsUpdateClientScreen.h(45,66): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsTotalBalance.h(57,82): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsTransferScreen.h(51,45): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsTransferScreen.h(56,46): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsTransferScreen.h(79,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsUpdateCurrency.h(14,46): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsCurrencyClaculator.h(17,51): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'OOP.cpp')
+  
+D:\OLDlaptep\Old repos\OOP\OOP\clsBankClient.h(376,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+D:\OLDlaptep\Old repos\OOP\OOP\clsUser.h(329,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  OOP.vcxproj -> D:\OLDlaptep\Old repos\OOP\Debug\OOP.exe
